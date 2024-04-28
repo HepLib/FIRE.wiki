@@ -1,4 +1,4 @@
-There are 3 versions of FIRE:
+There are **3** versions of `FIRE`:
 - Polynomial version, located at `M/FIRE`
   ```
   M/FIRE -h
