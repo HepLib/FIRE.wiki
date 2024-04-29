@@ -21,7 +21,8 @@ There are **3** versions of `FIRE`:
     -lmt1 <num>: set limit to activate -lt1.
     -lmt2 <num>: set limit to activate -lt2.
     -lmt <num>: to set both -lmt1/-lmt2, lower priority than -lmt1/-lmt2.
-    -ltm <numb>: to set lt mode in forward-stage, non-zero for cached mode.
+    -ltm <num>: to set lt mode in forward-stage, non-zero for cached mode.
+    -mode <num>: to set instruction flow mode in forward state, 0-auto, 1-prime, 2-poly.
     -dbo: DB exported to and imported from file to save memory.
     -re: will continue to run from the saving point (imply -dbo).
     -skip: just by pass if the .tables exists.
@@ -58,7 +59,8 @@ There are **3** versions of `FIRE`:
     -lmt1 <num>: set limit to activate -lt1.
     -lmt2 <num>: set limit to activate -lt2.
     -lmt <num>: to set both -lmt1/-lmt2, lower priority than -lmt1/-lmt2.
-    -ltm <numb>: to set lt mode in forward-stage, non-zero for cached mode.
+    -ltm <num>: to set lt mode in forward-stage, non-zero for cached mode.
+    -mode <num>: to set instruction flow mode in forward state, 0-auto, 1-prime, 2-poly.
     -dbo: DB exported to and imported from file to save memory.
     -re: will continue to run from the saving point (imply -dbo).
     -skip: just by pass if the .tables exists.
@@ -94,7 +96,8 @@ There are **3** versions of `FIRE`:
     -lmt1 <num>: set limit to activate -lt1.
     -lmt2 <num>: set limit to activate -lt2.
     -lmt <num>: to set both -lmt1/-lmt2, lower priority than -lmt1/-lmt2.
-    -ltm <numb>: to set lt mode in forward-stage, non-zero for cached mode.
+    -ltm <num>: to set lt mode in forward-stage, non-zero for cached mode.
+    -mode <num>: to set instruction flow mode in forward state, 0-auto, 1-prime, 2-poly.
     -dbo: DB exported to and imported from file to save memory.
     -re: will continue to run from the saving point (imply -dbo).
     -skip: just by pass if the .tables exists.
