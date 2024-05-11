@@ -1,7 +1,7 @@
 There are **3** versions of `FIRE`:
 - Polynomial version, located at `M/FIRE`
 ```
-M/FIRE -h
+ M/FIRE -h
 #Q/FIRE -h
 #F/FIRE -h
 ```
@@ -14,10 +14,10 @@ Supported commond line options:
 -prime <n>: prime index, higher priority than config file.
 -t <n|n1,n2>: threads size, n1-forward & n2-backward.
 -lt <n|n1,n2>: level threads, n1-forward & n2-backward.
+-llmt <n|n1,n2>: limit to activate -lt (n terms).
 -tp <n>: tasks/threads pool size.
--lmt <n|n1,n2>: limit to activate -lt (n terms).
--lmtp <n>: limit to activate -tp, (n terms).
--len <n>: length limit to activate -tp, (in a term).
+-lmt <n>: limit to activate -tp, (n terms).
+-len <n>: length limit to activate -tp, (in one term).
 -ifm <n>: instruction flow mode, 0-auto | 1-prime | 2-poly.
 -dbo: DB exported to and imported from file to save memory.
 -re:  continue to run from the saving point (imply -dbo).
